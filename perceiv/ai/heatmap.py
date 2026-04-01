@@ -2,7 +2,7 @@ from io import BytesIO
 
 import base64
 import numpy as np
-from PIL import Image
+from PIL import Image    
 
 
 def create_heatmap_overlay(image: Image.Image) -> str:
